@@ -9,6 +9,8 @@ belt's places. A finished cake gets its cherry, is served, and the stand
 takes the next order. Serve every order before the belt is full of layers no
 cake can use.
 
+**Play:** https://senihyildirim.github.io/conveyor-cake-rush/
+
 Three levels: Easy, Medium and Hard.
 
 ## Run locally
